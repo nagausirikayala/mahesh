@@ -1,0 +1,447 @@
+.nav{
+    display: flex;
+    justify-content: space-around;
+    height: 70px;
+    border: 2px solid gainsboro ;
+}
+@media (max-width: 470px) {
+  .nav{
+      width:100%;
+      display: flex;
+      align-items: center;
+  }
+  .nav2{
+      place-items: none;
+  }
+  .box2 {
+    align-items: center;
+  }
+}
+.subnav1
+{
+     height: 70px;
+     width: 260px;
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+     margin-left: 1%;
+}
+.subnav1 img{
+    height: 54px;
+    width: 150px; 
+    border: none;
+}
+h6{
+    display: flex;
+}
+.card {
+     box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+h3{
+    margin-top: 3%;
+}
+.subnav2
+{
+    margin-left: 17%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 400px;
+    color: gray;
+} 
+.subnav3
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 250px;
+}
+#correct
+{
+     color: blue;
+     margin-left: 100%;
+     width: 200px;
+}
+
+.h {
+    padding: 5%;
+}
+
+.box {
+    display: flex;
+}
+
+.nav2 {
+    height: 70px;
+    border: 3px solid gainsboro;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+img {
+    height: 300px;
+    width: 100%;
+    border: 3px solid black;
+    z-index: -1;
+}
+
+.nav3 {
+    height: 70px;
+    background-color: lightskyblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.tick {
+    width: 100px;
+}
+.ht{
+    position: absolute;
+    left: 15%;
+    color: black;
+}
+.nav3 button{
+    margin-right: 5%;
+}
+.box2 {
+    position: absolute;
+    top: 50%;
+    background: rgba(0, 0, 0, 0.5)url(building);
+    border: 3px solid black;
+    height: 150px;
+    width: 70%;
+    align-items: center;
+    margin-left: 10%;
+    color: white;
+}
+
+.box3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h3 {
+    color: black;
+    position: absolute;
+    top: 32%;
+    color: white;
+    left: 18%;
+}
+
+input {
+    height: 50px;
+    width: 70%;
+    margin-left: 9%;
+    margin-top: 39px;
+}
+
+.box5 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.down {
+    background-color: white;
+    color: black;
+    margin: auto;
+    margin-left: 10%;
+}
+
+.down1 {
+    padding: 5%;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    align-items: center;
+    width: 600px;
+    z-index: 1;
+    position: relative;
+    top: 150px;
+    right: 80px;
+    visibility: hidden;
+}
+
+.down:hover~.down1 {
+    visibility: visible;
+}
+
+.show1{
+    background-color: white;
+    color: black;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 40px;
+}
+
+.showA{
+    padding: 2%;
+    position: absolute;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    height: 350px;
+    width: 200px;
+    top:200px;
+    left:50px;
+    align-items: center;
+    visibility: hidden;
+    z-index: 1;
+    
+}
+
+.show1:hover~.showA {
+    visibility: visible;
+}
+.show2{
+    background-color: white;
+    color: black;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    left:20px ;
+}
+.showB{
+    padding: 2%;
+    position: absolute;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    height: 560px;
+    width: 200px;
+    top:200px;
+    left:200px;
+    align-items: center;
+    visibility: hidden;
+    z-index: 1;
+    
+}
+
+.show2:hover~.showB {
+    visibility: visible;
+}
+.show3{
+    background-color: white;
+    color: black;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 40px;
+}
+.showC{
+    padding: 2%;
+    position: absolute;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    height: 400px;
+    width: 200px;
+    top:200px;
+    left:370px;
+    align-items: center;
+    visibility: hidden;
+    z-index: 1;
+    
+}
+
+.show3:hover~.showC {
+    visibility: visible;
+}
+.show4{
+    background-color: white;
+    color: black;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    right: 20px;
+}
+.showD{
+    padding: 2%;
+    position: absolute;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    height: 510px;
+    width: 200px;
+    top:200px;
+    left:510px;
+    align-items: center;
+    visibility: hidden;
+    z-index: 1;
+    
+}
+
+.show4:hover~.showD {
+    visibility: visible;
+}
+.show5{
+    background-color: white;
+    color: black;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    right:50px ;
+}
+.showE{
+    padding: 2%;
+    position: absolute;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    height: 305px;
+    width: 200px;
+    top:200px;
+    left:700px;
+    align-items: center;
+    visibility: hidden;
+    z-index: 1;
+    
+}
+
+.show5:hover~.showE {
+    visibility: visible;
+}
+.show6{
+    background-color: white;
+    color: black;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    right: 10px;
+}
+.showF{
+    padding: 2%;
+    position: absolute;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    height: 300px;
+    width: 200px;
+    top:200px;
+    left:900px;
+    align-items: center;
+    visibility: hidden;
+    z-index: 1;
+    
+}
+
+.show6:hover~.showF {
+    visibility: visible;
+}
+.show7{
+    background-color: white;
+    color: black;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.showG{
+    padding: 2%;
+    position: absolute;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    height: 515px;
+    width: 200px;
+    top:200px;
+    left:1100px;
+    align-items: center;
+    visibility: hidden;
+    z-index: 2;
+    
+}
+
+.show7:hover~.showG {
+    visibility: visible;
+}
+
+.hb1 {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid gray;
+    border-radius: 20px;
+}
+.h2
+{
+    width: 100px;
+    display: flex;
+}
+.text {
+    display: flex;
+    margin-left: 10%;
+    margin-top: 2%;
+    justify-content: space-around;
+    width: 200px;
+    color: blue;
+}
+
+.text p {
+    color: gainsboro;
+}
+
+.hb2 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.n1 {
+    display: flex;
+    width: 250px;
+    justify-content: space-around;
+}
+
+.n {
+    border: 1px solid gainsboro;
+    border-radius: 30px;
+}
+
+.hb3 {
+    display: flex;
+    justify-content: space-around;
+    width: 90%;
+    align-items: center;
+    margin-left: 2%;
+}
+
+#m {
+    border: 2px solid gainsboro;
+    border-radius: 30px;
+}
+
+
+.link
+{
+    color: red;
+}
+h5{
+    display:flex;
+    width: 500px;
+    border: 2px solid black;
+}
+#chandu
+{
+    height: 370px;
+    width: 200px;
+}
+#chandu1
+{
+    width:100px;
+}
+.card
+{
+    z-index: -1;
+}

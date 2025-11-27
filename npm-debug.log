@@ -1,0 +1,312 @@
+0 info it worked if it ends with ok
+1 verbose cli [
+1 verbose cli   'C:\\Program Files\\nodejs\\node.exe',
+1 verbose cli   'C:\\Users\\b chandu\\node_modules\\npm\\bin\\npm-cli.js',
+1 verbose cli   'install'
+1 verbose cli ]
+2 info using npm@2.15.12
+3 info using node@v22.16.0
+4 verbose readDependencies loading dependencies from C:\Users\b chandu\dubizzle\latest\package.json
+5 verbose install where, deps [
+5 verbose install   'C:\\Users\\b chandu\\dubizzle\\latest',
+5 verbose install   [
+5 verbose install     'react',
+5 verbose install     'react-dom',
+5 verbose install     '@eslint/js',
+5 verbose install     '@types/react',
+5 verbose install     '@types/react-dom',
+5 verbose install     '@vitejs/plugin-react',
+5 verbose install     'eslint',
+5 verbose install     'eslint-plugin-react-hooks',
+5 verbose install     'eslint-plugin-react-refresh',
+5 verbose install     'globals',
+5 verbose install     'vite'
+5 verbose install   ]
+5 verbose install ]
+6 verbose install where, peers [ 'C:\\Users\\b chandu\\dubizzle\\latest', [] ]
+7 verbose installManyTop reading for lifecycle C:\Users\b chandu\dubizzle\latest\package.json
+8 info preinstall latest@0.0.0
+9 verbose readDependencies loading dependencies from C:\Users\b chandu\dubizzle\latest\package.json
+10 silly cache add args [ 'react-dom@^19.2.0', null ]
+11 verbose cache add spec react-dom@^19.2.0
+12 silly cache add parsed spec Result {
+12 silly cache add   raw: 'react-dom@^19.2.0',
+12 silly cache add   scope: null,
+12 silly cache add   name: 'react-dom',
+12 silly cache add   rawSpec: '^19.2.0',
+12 silly cache add   spec: '>=19.2.0 <20.0.0',
+12 silly cache add   type: 'range'
+12 silly cache add }
+13 silly addNamed react-dom@>=19.2.0 <20.0.0
+14 verbose addNamed ">=19.2.0 <20.0.0" is a valid semver range for react-dom
+15 silly addNameRange { name: 'react-dom', range: '>=19.2.0 <20.0.0', hasData: false }
+16 silly mapToRegistry name react-dom
+17 silly mapToRegistry using default registry
+18 silly mapToRegistry registry https://registry.npmjs.org/
+19 silly mapToRegistry data Result {
+19 silly mapToRegistry   raw: 'react-dom',
+19 silly mapToRegistry   scope: null,
+19 silly mapToRegistry   name: 'react-dom',
+19 silly mapToRegistry   rawSpec: '',
+19 silly mapToRegistry   spec: 'latest',
+19 silly mapToRegistry   type: 'tag'
+19 silly mapToRegistry }
+20 silly mapToRegistry uri https://registry.npmjs.org/react-dom
+21 verbose addNameRange registry:https://registry.npmjs.org/react-dom not in flight; fetching
+22 silly cache add args [ '@eslint/js@^9.39.1', null ]
+23 verbose cache add spec @eslint/js@^9.39.1
+24 silly cache add parsed spec Result {
+24 silly cache add   raw: '@eslint/js@^9.39.1',
+24 silly cache add   scope: '@eslint',
+24 silly cache add   name: '@eslint/js',
+24 silly cache add   rawSpec: '^9.39.1',
+24 silly cache add   spec: '>=9.39.1 <10.0.0',
+24 silly cache add   type: 'range'
+24 silly cache add }
+25 silly addNamed @eslint/js@>=9.39.1 <10.0.0
+26 verbose addNamed ">=9.39.1 <10.0.0" is a valid semver range for @eslint/js
+27 silly addNameRange { name: '@eslint/js', range: '>=9.39.1 <10.0.0', hasData: false }
+28 silly mapToRegistry name @eslint/js
+29 silly mapToRegistry scope (from package name) @eslint
+30 verbose mapToRegistry no registry URL found in name for scope @eslint
+31 silly mapToRegistry using default registry
+32 silly mapToRegistry registry https://registry.npmjs.org/
+33 silly mapToRegistry data Result {
+33 silly mapToRegistry   raw: '@eslint/js',
+33 silly mapToRegistry   scope: '@eslint',
+33 silly mapToRegistry   name: '@eslint/js',
+33 silly mapToRegistry   rawSpec: '',
+33 silly mapToRegistry   spec: 'latest',
+33 silly mapToRegistry   type: 'tag'
+33 silly mapToRegistry }
+34 silly mapToRegistry uri https://registry.npmjs.org/@eslint%2fjs
+35 verbose addNameRange registry:https://registry.npmjs.org/@eslint%2fjs not in flight; fetching
+36 silly cache add args [ '@types/react@^19.2.2', null ]
+37 verbose cache add spec @types/react@^19.2.2
+38 silly cache add parsed spec Result {
+38 silly cache add   raw: '@types/react@^19.2.2',
+38 silly cache add   scope: '@types',
+38 silly cache add   name: '@types/react',
+38 silly cache add   rawSpec: '^19.2.2',
+38 silly cache add   spec: '>=19.2.2 <20.0.0',
+38 silly cache add   type: 'range'
+38 silly cache add }
+39 silly addNamed @types/react@>=19.2.2 <20.0.0
+40 verbose addNamed ">=19.2.2 <20.0.0" is a valid semver range for @types/react
+41 silly addNameRange { name: '@types/react', range: '>=19.2.2 <20.0.0', hasData: false }
+42 silly mapToRegistry name @types/react
+43 silly mapToRegistry scope (from package name) @types
+44 verbose mapToRegistry no registry URL found in name for scope @types
+45 silly mapToRegistry using default registry
+46 silly mapToRegistry registry https://registry.npmjs.org/
+47 silly mapToRegistry data Result {
+47 silly mapToRegistry   raw: '@types/react',
+47 silly mapToRegistry   scope: '@types',
+47 silly mapToRegistry   name: '@types/react',
+47 silly mapToRegistry   rawSpec: '',
+47 silly mapToRegistry   spec: 'latest',
+47 silly mapToRegistry   type: 'tag'
+47 silly mapToRegistry }
+48 silly mapToRegistry uri https://registry.npmjs.org/@types%2freact
+49 verbose addNameRange registry:https://registry.npmjs.org/@types%2freact not in flight; fetching
+50 silly cache add args [ '@types/react-dom@^19.2.2', null ]
+51 verbose cache add spec @types/react-dom@^19.2.2
+52 silly cache add parsed spec Result {
+52 silly cache add   raw: '@types/react-dom@^19.2.2',
+52 silly cache add   scope: '@types',
+52 silly cache add   name: '@types/react-dom',
+52 silly cache add   rawSpec: '^19.2.2',
+52 silly cache add   spec: '>=19.2.2 <20.0.0',
+52 silly cache add   type: 'range'
+52 silly cache add }
+53 silly addNamed @types/react-dom@>=19.2.2 <20.0.0
+54 verbose addNamed ">=19.2.2 <20.0.0" is a valid semver range for @types/react-dom
+55 silly addNameRange { name: '@types/react-dom', range: '>=19.2.2 <20.0.0', hasData: false }
+56 silly mapToRegistry name @types/react-dom
+57 silly mapToRegistry scope (from package name) @types
+58 verbose mapToRegistry no registry URL found in name for scope @types
+59 silly mapToRegistry using default registry
+60 silly mapToRegistry registry https://registry.npmjs.org/
+61 silly mapToRegistry data Result {
+61 silly mapToRegistry   raw: '@types/react-dom',
+61 silly mapToRegistry   scope: '@types',
+61 silly mapToRegistry   name: '@types/react-dom',
+61 silly mapToRegistry   rawSpec: '',
+61 silly mapToRegistry   spec: 'latest',
+61 silly mapToRegistry   type: 'tag'
+61 silly mapToRegistry }
+62 silly mapToRegistry uri https://registry.npmjs.org/@types%2freact-dom
+63 verbose addNameRange registry:https://registry.npmjs.org/@types%2freact-dom not in flight; fetching
+64 verbose request uri https://registry.npmjs.org/react-dom
+65 verbose request no auth needed
+66 info attempt registry request try #1 at 10:48:41 am
+67 verbose request id 79ae17c4a4e66892
+68 http request GET https://registry.npmjs.org/react-dom
+69 verbose request uri https://registry.npmjs.org/@eslint%2fjs
+70 verbose request no auth needed
+71 info attempt registry request try #1 at 10:48:41 am
+72 http request GET https://registry.npmjs.org/@eslint%2fjs
+73 verbose request uri https://registry.npmjs.org/@types%2freact
+74 verbose request no auth needed
+75 info attempt registry request try #1 at 10:48:41 am
+76 http request GET https://registry.npmjs.org/@types%2freact
+77 silly cache add args [ '@vitejs/plugin-react@^5.1.0', null ]
+78 verbose cache add spec @vitejs/plugin-react@^5.1.0
+79 silly cache add parsed spec Result {
+79 silly cache add   raw: '@vitejs/plugin-react@^5.1.0',
+79 silly cache add   scope: '@vitejs',
+79 silly cache add   name: '@vitejs/plugin-react',
+79 silly cache add   rawSpec: '^5.1.0',
+79 silly cache add   spec: '>=5.1.0 <6.0.0',
+79 silly cache add   type: 'range'
+79 silly cache add }
+80 silly addNamed @vitejs/plugin-react@>=5.1.0 <6.0.0
+81 verbose addNamed ">=5.1.0 <6.0.0" is a valid semver range for @vitejs/plugin-react
+82 silly addNameRange {
+82 silly addNameRange   name: '@vitejs/plugin-react',
+82 silly addNameRange   range: '>=5.1.0 <6.0.0',
+82 silly addNameRange   hasData: false
+82 silly addNameRange }
+83 silly mapToRegistry name @vitejs/plugin-react
+84 silly mapToRegistry scope (from package name) @vitejs
+85 verbose mapToRegistry no registry URL found in name for scope @vitejs
+86 silly mapToRegistry using default registry
+87 silly mapToRegistry registry https://registry.npmjs.org/
+88 silly mapToRegistry data Result {
+88 silly mapToRegistry   raw: '@vitejs/plugin-react',
+88 silly mapToRegistry   scope: '@vitejs',
+88 silly mapToRegistry   name: '@vitejs/plugin-react',
+88 silly mapToRegistry   rawSpec: '',
+88 silly mapToRegistry   spec: 'latest',
+88 silly mapToRegistry   type: 'tag'
+88 silly mapToRegistry }
+89 silly mapToRegistry uri https://registry.npmjs.org/@vitejs%2fplugin-react
+90 verbose addNameRange registry:https://registry.npmjs.org/@vitejs%2fplugin-react not in flight; fetching
+91 silly cache add args [ 'eslint@^9.39.1', null ]
+92 verbose cache add spec eslint@^9.39.1
+93 silly cache add parsed spec Result {
+93 silly cache add   raw: 'eslint@^9.39.1',
+93 silly cache add   scope: null,
+93 silly cache add   name: 'eslint',
+93 silly cache add   rawSpec: '^9.39.1',
+93 silly cache add   spec: '>=9.39.1 <10.0.0',
+93 silly cache add   type: 'range'
+93 silly cache add }
+94 silly addNamed eslint@>=9.39.1 <10.0.0
+95 verbose addNamed ">=9.39.1 <10.0.0" is a valid semver range for eslint
+96 silly addNameRange { name: 'eslint', range: '>=9.39.1 <10.0.0', hasData: false }
+97 silly mapToRegistry name eslint
+98 silly mapToRegistry using default registry
+99 silly mapToRegistry registry https://registry.npmjs.org/
+100 silly mapToRegistry data Result {
+100 silly mapToRegistry   raw: 'eslint',
+100 silly mapToRegistry   scope: null,
+100 silly mapToRegistry   name: 'eslint',
+100 silly mapToRegistry   rawSpec: '',
+100 silly mapToRegistry   spec: 'latest',
+100 silly mapToRegistry   type: 'tag'
+100 silly mapToRegistry }
+101 silly mapToRegistry uri https://registry.npmjs.org/eslint
+102 verbose addNameRange registry:https://registry.npmjs.org/eslint not in flight; fetching
+103 silly cache add args [ 'eslint-plugin-react-hooks@^7.0.1', null ]
+104 verbose cache add spec eslint-plugin-react-hooks@^7.0.1
+105 silly cache add parsed spec Result {
+105 silly cache add   raw: 'eslint-plugin-react-hooks@^7.0.1',
+105 silly cache add   scope: null,
+105 silly cache add   name: 'eslint-plugin-react-hooks',
+105 silly cache add   rawSpec: '^7.0.1',
+105 silly cache add   spec: '>=7.0.1 <8.0.0',
+105 silly cache add   type: 'range'
+105 silly cache add }
+106 silly addNamed eslint-plugin-react-hooks@>=7.0.1 <8.0.0
+107 verbose addNamed ">=7.0.1 <8.0.0" is a valid semver range for eslint-plugin-react-hooks
+108 silly addNameRange {
+108 silly addNameRange   name: 'eslint-plugin-react-hooks',
+108 silly addNameRange   range: '>=7.0.1 <8.0.0',
+108 silly addNameRange   hasData: false
+108 silly addNameRange }
+109 silly mapToRegistry name eslint-plugin-react-hooks
+110 silly mapToRegistry using default registry
+111 silly mapToRegistry registry https://registry.npmjs.org/
+112 silly mapToRegistry data Result {
+112 silly mapToRegistry   raw: 'eslint-plugin-react-hooks',
+112 silly mapToRegistry   scope: null,
+112 silly mapToRegistry   name: 'eslint-plugin-react-hooks',
+112 silly mapToRegistry   rawSpec: '',
+112 silly mapToRegistry   spec: 'latest',
+112 silly mapToRegistry   type: 'tag'
+112 silly mapToRegistry }
+113 silly mapToRegistry uri https://registry.npmjs.org/eslint-plugin-react-hooks
+114 verbose addNameRange registry:https://registry.npmjs.org/eslint-plugin-react-hooks not in flight; fetching
+115 silly cache add args [ 'eslint-plugin-react-refresh@^0.4.24', null ]
+116 verbose cache add spec eslint-plugin-react-refresh@^0.4.24
+117 silly cache add parsed spec Result {
+117 silly cache add   raw: 'eslint-plugin-react-refresh@^0.4.24',
+117 silly cache add   scope: null,
+117 silly cache add   name: 'eslint-plugin-react-refresh',
+117 silly cache add   rawSpec: '^0.4.24',
+117 silly cache add   spec: '>=0.4.24 <0.5.0',
+117 silly cache add   type: 'range'
+117 silly cache add }
+118 silly addNamed eslint-plugin-react-refresh@>=0.4.24 <0.5.0
+119 verbose addNamed ">=0.4.24 <0.5.0" is a valid semver range for eslint-plugin-react-refresh
+120 silly addNameRange {
+120 silly addNameRange   name: 'eslint-plugin-react-refresh',
+120 silly addNameRange   range: '>=0.4.24 <0.5.0',
+120 silly addNameRange   hasData: false
+120 silly addNameRange }
+121 silly mapToRegistry name eslint-plugin-react-refresh
+122 silly mapToRegistry using default registry
+123 silly mapToRegistry registry https://registry.npmjs.org/
+124 silly mapToRegistry data Result {
+124 silly mapToRegistry   raw: 'eslint-plugin-react-refresh',
+124 silly mapToRegistry   scope: null,
+124 silly mapToRegistry   name: 'eslint-plugin-react-refresh',
+124 silly mapToRegistry   rawSpec: '',
+124 silly mapToRegistry   spec: 'latest',
+124 silly mapToRegistry   type: 'tag'
+124 silly mapToRegistry }
+125 silly mapToRegistry uri https://registry.npmjs.org/eslint-plugin-react-refresh
+126 verbose addNameRange registry:https://registry.npmjs.org/eslint-plugin-react-refresh not in flight; fetching
+127 silly cache add args [ 'globals@^16.5.0', null ]
+128 verbose cache add spec globals@^16.5.0
+129 silly cache add parsed spec Result {
+129 silly cache add   raw: 'globals@^16.5.0',
+129 silly cache add   scope: null,
+129 silly cache add   name: 'globals',
+129 silly cache add   rawSpec: '^16.5.0',
+129 silly cache add   spec: '>=16.5.0 <17.0.0',
+129 silly cache add   type: 'range'
+129 silly cache add }
+130 silly addNamed globals@>=16.5.0 <17.0.0
+131 verbose addNamed ">=16.5.0 <17.0.0" is a valid semver range for globals
+132 silly addNameRange { name: 'globals', range: '>=16.5.0 <17.0.0', hasData: false }
+133 silly mapToRegistry name globals
+134 silly mapToRegistry using default registry
+135 silly mapToRegistry registry https://registry.npmjs.org/
+136 silly mapToRegistry data Result {
+136 silly mapToRegistry   raw: 'globals',
+136 silly mapToRegistry   scope: null,
+136 silly mapToRegistry   name: 'globals',
+136 silly mapToRegistry   rawSpec: '',
+136 silly mapToRegistry   spec: 'latest',
+136 silly mapToRegistry   type: 'tag'
+136 silly mapToRegistry }
+137 silly mapToRegistry uri https://registry.npmjs.org/globals
+138 verbose addNameRange registry:https://registry.npmjs.org/globals not in flight; fetching
+139 verbose stack Error: Unsupported URL Type: npm:rolldown-vite@7.2.2
+139 verbose stack     at parseUrl (C:\Users\b chandu\node_modules\npm\node_modules\npm-package-arg\npa.js:169:13)
+139 verbose stack     at npa (C:\Users\b chandu\node_modules\npm\node_modules\npm-package-arg\npa.js:75:12)
+139 verbose stack     at resolver (C:\Users\b chandu\node_modules\npm\lib\install.js:845:42)
+139 verbose stack     at Timeout._onTimeout (C:\Users\b chandu\node_modules\npm\lib\install.js:840:7)
+139 verbose stack     at listOnTimeout (node:internal/timers:588:17)
+139 verbose stack     at process.processTimers (node:internal/timers:523:7)
+140 verbose cwd C:\Users\b chandu\dubizzle\latest
+141 error Windows_NT 10.0.26100
+142 error argv "C:\\Program Files\\nodejs\\node.exe" "C:\\Users\\b chandu\\node_modules\\npm\\bin\\npm-cli.js" "install"
+143 error node v22.16.0
+144 error npm  v2.15.12
+145 error Unsupported URL Type: npm:rolldown-vite@7.2.2
+146 error If you need help, you may report this error at:
+146 error     <https://github.com/npm/npm/issues>
+147 verbose exit [ 1, true ]
